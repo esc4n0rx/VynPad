@@ -11,7 +11,7 @@
     "format:check": "prettier --check ."
   },
   "devDependencies": {
-    "ajv": "^8.20.0",
-    "prettier": "^3.9.9"
+    "ajv": "^8.21.0",
+    "prettier": "^3.10.3"
   }
 }
